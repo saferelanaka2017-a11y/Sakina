@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">سكينة</string>
+    <string name="app_name_en">Sakina</string>
+    <string name="home_start_reading">بدء القراءة</string>
+    <string name="home_dedication">الإهداء</string>
+    <string name="home_salawat_reminder">لا تنس نصيبك اليوم من الصلاة على النبي ﷺ</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_notifications">التنبيهات</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_voice_search">البحث الصوتي</string>
+    <string name="action_search_quran">البحث في القرآن</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_favorite">المفضلة</string>
+    <string name="action_bookmark">حفظ العلامة</string>
+    <string name="action_tafsir">التفسير</string>
+    <string name="action_listen">استماع</string>
+    <string name="action_play">تشغيل</string>
+    <string name="action_pause">إيقاف</string>
+    <string name="action_close">إغلاق</string>
+    <string name="search_hint">ابحث عن آية أو سورة أو اضغط الميكروفون...</string>
+    <string name="voice_listening">جاري الاستماع... تكلّم بالآية أو اسم السورة</string>
+    <string name="voice_permission_needed">يلزم السماح باستخدام الميكروفون لتفعيل البحث الصوتي</string>
+    <string name="voice_grant_permission">منح الصلاحية</string>
+    <string name="loading">جاري التحميل…</string>
+    <string name="offline_notice">يتم العرض من النسخة المحفوظة</string>
+    <string name="dedication_title">صدقة جارية</string>
+    <string name="dedication_subtitle">أهدي ثواب هذا العمل إلى روح والدي ووالدتي</string>
+    <string name="dedication_names">المرحوم بإذن الله\nمحمود أبو عامر</string>
+    <string name="dedication_prayer_body">نسأل الله أن يغفر لهما ويرحمهما،\nوأن يجعل هذا العمل في ميزان\nحسناتهما،\nوموتى المسلمين أجمعين.</string>
+    <string name="dedication_reward_dua">اللهم اكتب الأجر لكل من قرأ،\nوساهم في نشر هذا التطبيق.</string>
+    <string name="dedication_author">محمد أبو عامر</string>
+    <string name="dedication_fatiha_request">نسألكم قراءة الفاتحة لهما ولأموات المسلمين</string>
+    <string name="dedication_portrait_desc">صورة الوالدين رحمهما الله</string>
+</resources>

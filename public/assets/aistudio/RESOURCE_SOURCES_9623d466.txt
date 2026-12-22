@@ -1,0 +1,136 @@
+El Mushaf — resource sources and copyright notices
+
+These notices identify resources actually used in the application. They do not
+replace their individual licenses or grant rights not provided by their owners.
+
+KFGQPC Unicode Mushaf
+Quran Unicode text, page/juz fields and source line distribution: King Fahd
+Glorious Quran Printing Complex (KFGQPC), kfgqpc_hafs_v30 package.
+Official source: https://qurancomplex.gov.sa/quran-dev/
+Archive: https://download.qurancomplex.gov.sa/resources_dev/kfgqpc_hafs_v30.zip
+The original JSON, TTF and source DOCX were verified against the official ZIP.
+The line-offset table is derived from that DOCX, not from another app's artwork.
+Hafs v30 font: Copyright (c) 2010 KFGQPC. All rights reserved.
+The complete custom font EULA is preserved separately and inside the TTF.
+No separate named license for the accompanying JSON/page data was found.
+The font EULA is not represented as a license for the dataset.
+
+Sole Quran text source
+The KFGQPC JSON above supplies the reader, search, favorites, verse sharing,
+audio verse labels and Quran-data-backed supplications. The retired Tanzil
+Quran text and full per-verse pagination files are no longer loaded or bundled.
+Its exact former text notice is retained separately for historical provenance
+in assets/licenses/TANZIL_LEGACY_TEXT_NOTICE.txt; it does not describe active
+Quran text use.
+
+Quarter and hizb labels
+All 240 quarter starts are independently verified from the official KFGQPC
+printed Mushaf and Hafs v30 JSON, not generated from Tanzil metadata.
+https://dm.qurancomplex.gov.sa/
+https://dm.qurancomplex.gov.sa/rights/
+https://dm.qurancomplex.gov.sa/Download/1441-AI-hafs.zip
+The official print archive matches its published SHA-256. Its usage-rights
+page explicitly permits free use in software and other listed fields.
+No broader license or endorsement is claimed. Full reproducible boundary
+verification: docs/kfgqpc-quarter-verification.json and
+ tools/verify_kfgqpc_quarters.py. Quarter 106 starts at 15:49, as printed.
+
+Retained historical reading-position compatibility ONLY
+Source for 11 exceptions: Tanzil Quran metadata, version 1.0.
+Upstream notice: copyright="(C) 2008-2009 Tanzil.info" license="cc-by".
+https://tanzil.net/docs/quran_metadata
+https://tanzil.net/res/text/metadata/quran-data.xml
+lib/legacy_reader_compatibility.dart retains 11 historical page-start verse
+IDs because older application releases used those page assignments. Fourteen
+former exceptions were proven to produce the same saved page with KFGQPC data
+and removed. The other 593 effective page targets use KFGQPC directly. These
+exceptions only migrate old page-only preferences; they never supply current
+Quran text, page layout, quarter labels or Tafsir. They cannot be discarded
+while preserving direct upgrades from all old releases. Their CC BY credit is
+retained; its version was not specified upstream. The test fixture records
+previous application migration outcomes for regression checks.
+
+Tafsir Muyassar
+Publisher and direct distribution source: King Fahd Glorious Quran Printing
+Complex (KFGQPC), official Tafseer Mouaser developer edition 3.0.
+https://qurancomplex.gov.sa/quran-dev/
+https://download.qurancomplex.gov.sa/resources_dev/hafs_tafseerMouaser_v3.zip
+All 6,236 records are independently imported from this official archive;
+its published MD5 and SHA-1 checksums match. All nested quotation text and
+XML tails are retained. Span markup is flattened and custom quotation brackets
+are displayed as ordinary parentheses. No old Tafsir entry is used as fallback.
+The original package read.me is bundled as KFGQPC_TAFSIR_README.txt.
+The publisher explicitly offers this resource for developer application use.
+No separate named dataset license was found. No broader raw-data resale,
+sublicensing or blanket commercial-use permission is claimed. The font EULA
+is not a dataset license. Other font and asset licenses remain applicable.
+The former Tanzil Tafsir distribution copy is no longer bundled or loaded.
+
+Fonts other than Hafs v30
+Amiri Quran: Copyright 2010-2022 The Amiri Project Authors
+(https://github.com/aliftype/amiri). SIL Open Font License 1.1.
+SajdahSymbol application alias: Noto Sans Arabic-derived symbol font,
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic).
+SIL Open Font License 1.1.
+ShareLatin application alias (share_latin.ttf): embedded family Roboto.
+Copyright 2011 Google Inc. All Rights Reserved. Apache License 2.0.
+The full existing font license files are preserved and bundled, not replaced
+by these summaries. None of these three fonts is attributed to KFGQPC.
+
+Flutter template/platform assets
+The unchanged iOS LaunchImage files match Flutter SDK template images.
+Copyright 2014 The Flutter Authors. All rights reserved. The complete Flutter
+BSD license is bundled as assets/licenses/flutter_LICENSE.txt. Flutter and
+package dependency notices, including icon-font notices, remain under their
+respective licenses and normal generated Flutter license registrations.
+Material Icons: embedded font copyright 2019 Google LLC. All Rights Reserved.;
+Apache 2.0. CupertinoIcons: the cupertino_icons package is MIT licensed,
+Copyright (c) 2016 Vladimir Kharlampidi. Their complete notices were verified
+in the existing generated Flutter NOTICES.Z; no dependency notice is removed.
+
+Decorative images, logos, frames and application icons
+Project-supplied artwork and its derived launcher/icon sizes are not attributed
+to KFGQPC or Tanzil. Embedded metadata identifies ChatGPT/gpt-image generation
+for some PNGs; that evidence is not proof of the generation account, ownership
+of reference artwork or a transfer of output rights. Other PNGs lack a named
+creator/license notice. No blanket public-domain or commercial-use license is
+asserted. Existing PNG metadata remains intact. Retain original generation,
+purchase or permission records for these assets; attribution cannot replace
+missing ownership evidence. The file-by-file inventory is in the repository's
+docs/asset-source-inventory.json.
+
+Qibla alignment sound
+assets/sounds/qibla_ding.wav is a project-added local WAV. No creator, license
+or third-party download record was found in the file/repository evidence.
+It is not attributed to KFGQPC. A source/permission record remains outstanding.
+
+Remote Quran recitations
+Provider: MP3Quran (mp3quran.net), whole-surah recordings with ayah timings.
+The site states its recitations may be used by everyone, including for
+commercial purposes. Recording copyrights remain with the respective reciters.
+
+Remote audio tafsir
+Provider: MP3Quran (mp3quran.net), "Summary of Tafsir al-Tabari"
+(الخلاصة من تفسير الطبري), listed at https://www.mp3quran.net/ar/tafsirs.
+The parts stream online, or are downloaded for offline listening on request.
+Recording copyrights remain with their owners.
+
+Other religious text
+The supplied Umrah-prayer catalog and inline worship/ruqyah text carry religious
+references in the existing content. A Quran/hadith reference or a Quran.com,
+Sunnah.com, Bin Baz or Dorar link is not proof that the digital wording was
+licensed by that site or produced by KFGQPC. Existing citations remain intact;
+no unverified publisher ownership or license is assigned to those passages.
+
+Other service credits
+Prayer calculations: AlAdhan / Islamic Network.
+Place lookup: Open-Meteo geocoding.
+Existing in-app provider links are preserved. These credits do not attribute
+those services to KFGQPC or relicense their data.
+
+Share signature artwork
+assets/images/share_signature_reference.png is the transparent PNG supplied by
+ the app owner on 27 October 2026 for direct use, without recoloring or redrawing.
+Its SHA-256 is 387221d5d73226a8d8448b2b6e48f90d4a8763a92d7ae5b6557688875f115bc7.
+This app branding artwork is not a KFGQPC or Tanzil resource. No third-party
+license or ownership claim is inferred from the upload.
